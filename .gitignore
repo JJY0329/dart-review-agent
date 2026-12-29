@@ -1,0 +1,7 @@
+.env
+.venv/
+data/
+runs/
+reports/
+__pycache__/
+*.zip

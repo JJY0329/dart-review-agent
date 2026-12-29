@@ -1,0 +1,14 @@
+services:
+  demo:
+    build: .
+    ports:
+      - "127.0.0.1:${PORT:-8000}:8000" # 이 컴퓨터에서만 열린다. 새로 검토하면 비용이 나가기 때문이다
+    env_file:
+      - path: .env # 없어도 켜진다. 그때는 저장된 결과만 보인다
+        required: false
+    volumes:
+      - data:/app/data # 받은 보고서
+      - reports:/app/reports # 새로 검토한 결과
+volumes:
+  data:
+  reports:
