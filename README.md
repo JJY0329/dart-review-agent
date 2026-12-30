@@ -4,9 +4,9 @@
 
 **[결과 화면 보기](https://jjy0329.github.io/dart-review-agent/)**
 
-[![NAVER 사업보고서 검토 결과](docs/capture.png)](https://jjy0329.github.io/dart-review-agent/)
+[![LG전자 사업보고서 검토 결과](docs/capture.png)](https://jjy0329.github.io/dart-review-agent/)
 
-NAVER 2024년 사업보고서에서 당기말 금액 자리에 전년도 금액이 적힌 오기를 찾은 예시입니다. ([DART 원문](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250318000645))
+LG전자 2024년 사업보고서에서, 현금흐름이 7조 515억원에서 4조 9,346억원으로 줄었는데 "증가"라고 적힌 오기를 짚어 낸 예시입니다. ([DART 원문](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250317001029))
 
 ## 배경
 
